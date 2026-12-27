@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Selah
+Comment=Read and study Scripture offline
+Exec=selah
+Icon=org.selah.Reader
+Terminal=false
+Categories=Education;Literature;
+Keywords=Bible;Scripture;Study;Atlas;Concordance;Reading;
+StartupNotify=true

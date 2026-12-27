@@ -1,0 +1,205 @@
+[
+  {
+    "file": "data/engbsb_vpl.zip",
+    "url": "https://ebible.org/Scriptures/engbsb_vpl.zip",
+    "sha256": "3b016eac86c27ba3eac37288600345a6bcbbe541c206308b1ff35a49223547f5",
+    "bytes": 4326225,
+    "terms": "See archive notices and https://ebible.org/Scriptures/details.php?id=engbsb; review territorial restrictions before distribution."
+  },
+  {
+    "file": "inputs/engbsb_usfm.zip",
+    "url": "https://ebible.org/Scriptures/engbsb_usfm.zip",
+    "sha256": "6afa872ce853160e8ef3b7c8f7a18fcaf37ee1de97ec1dd1fab272275e860564",
+    "bytes": 3021646,
+    "terms": "See archive notices and https://ebible.org/Scriptures/details.php?id=engbsb; review territorial restrictions before distribution."
+  },
+  {
+    "file": "data/eng-web_vpl.zip",
+    "url": "https://ebible.org/Scriptures/eng-web_vpl.zip",
+    "sha256": "5aa81422856da9dc3f9544ea2ba88ee73014648c86490edbbcb0e7655a7925ac",
+    "bytes": 5345629,
+    "terms": "See archive notices and https://ebible.org/Scriptures/details.php?id=eng-web; review territorial restrictions before distribution."
+  },
+  {
+    "file": "inputs/eng-web_usfm.zip",
+    "url": "https://ebible.org/Scriptures/eng-web_usfm.zip",
+    "sha256": "dfae528874483d02110abf8e3e78a1a9ae395870ba529f461bbdd9bb74374414",
+    "bytes": 3249599,
+    "terms": "See archive notices and https://ebible.org/Scriptures/details.php?id=eng-web; review territorial restrictions before distribution."
+  },
+  {
+    "file": "data/eng-kjv_vpl.zip",
+    "url": "https://ebible.org/Scriptures/eng-kjv_vpl.zip",
+    "sha256": "8db5f956138a848a811f4e62b8f30ab3ef71c8d136559f919ac9ec5346b1b441",
+    "bytes": 5227886,
+    "terms": "See archive notices and https://ebible.org/Scriptures/details.php?id=eng-kjv; review territorial restrictions before distribution."
+  },
+  {
+    "file": "inputs/eng-kjv_usfm.zip",
+    "url": "https://ebible.org/Scriptures/eng-kjv_usfm.zip",
+    "sha256": "2d88d0a00a0af0862457416c15656f617cfa64fe4c52b68cd8c4127302385508",
+    "bytes": 2771067,
+    "terms": "See archive notices and https://ebible.org/Scriptures/details.php?id=eng-kjv; review territorial restrictions before distribution."
+  },
+  {
+    "file": "data/engBBE_vpl.zip",
+    "url": "https://ebible.org/Scriptures/engBBE_vpl.zip",
+    "sha256": "71ad30788aa436f8596ffa6d35e47dee85ac915717b50742650fcd1951ef5240",
+    "bytes": 4213276,
+    "terms": "See archive notices and https://ebible.org/Scriptures/details.php?id=engBBE; review territorial restrictions before distribution."
+  },
+  {
+    "file": "inputs/grctr.zip",
+    "url": "https://ebible.org/Scriptures/grctr_vpl.zip",
+    "sha256": "f176cb68e84c5dcac810115c5a0b18955c738a7f24915a98d9ea935a5a59aded",
+    "bytes": 1416567,
+    "terms": "Robert Adam Boyd, Textus Receptus 2022. Public domain. https://ebible.org/details.php?id=grctr"
+  },
+  {
+    "file": "studies/WLC.json",
+    "url": "https://raw.githubusercontent.com/scrollmapper/bible_databases/master/formats/json/WLC.json",
+    "sha256": "9e126b91beee6feb87378b7bb84092093c2f76752cf0f043f3c81b611a3473fa",
+    "bytes": 8569928,
+    "terms": "Westminster Leningrad Codex, public domain per https://raw.githubusercontent.com/scrollmapper/bible_databases/master/sources/hbo/WLC/README.md"
+  },
+  {
+    "file": "studies/cross-references.zip",
+    "url": "https://a.openbible.info/data/cross-references.zip",
+    "sha256": "ab02b3c0e5d53cdeafcf7328026dddfd75ca3be661f6e61d8e3bb26f940decd8",
+    "bytes": 1983954,
+    "terms": "OpenBible.info, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ (selected and transformed)"
+  },
+  {
+    "file": "geo/ancient.jsonl",
+    "url": "https://raw.githubusercontent.com/openbibleinfo/Bible-Geocoding-Data/main/data/ancient.jsonl",
+    "sha256": "b8187aa4737e8517ccc090f765d2be11da4c548cd2a59d3cdcb62e952cb8c0f2",
+    "bytes": 11550193,
+    "terms": "OpenBible.info, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ (selected and transformed)"
+  },
+  {
+    "file": "geo/modern.jsonl",
+    "url": "https://raw.githubusercontent.com/openbibleinfo/Bible-Geocoding-Data/main/data/modern.jsonl",
+    "sha256": "da731f6e110bac4ea66a9f037a0a31cfb11c4f1efc1206aa9e109092b2c60087",
+    "bytes": 3224520,
+    "terms": "OpenBible.info, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ (selected and transformed)"
+  },
+  {
+    "file": "geo/ne_10m_coastline.geojson",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_coastline.geojson",
+    "sha256": "6f75ae0e0de157b14946e2255eb1f5486d9a13819032e26d4610852d296788f6",
+    "bytes": 10110735,
+    "terms": "Natural Earth, public domain; cropped."
+  },
+  {
+    "file": "inputs/strongsgreek.xml",
+    "url": "https://raw.githubusercontent.com/openscriptures/strongs/master/greek/StrongsGreekDictionaryXML_1.4/strongsgreek.xml",
+    "sha256": "df928f01b37632f8af9f16289ce58d10b958014cb5dbd1e1ea715a8d311a0625",
+    "bytes": 2636209,
+    "terms": "Ulrik Petersen, Greek Strong’s XML 1.4, public domain."
+  },
+  {
+    "file": "inputs/HebrewStrong.xml",
+    "url": "https://raw.githubusercontent.com/openscriptures/HebrewLexicon/master/HebrewStrong.xml",
+    "sha256": "a628f4f89f8bdaf2483fd3faf1abc8653cc6717758dfc9f24beb7571d9bdd0c4",
+    "bytes": 2749042,
+    "terms": "Open Scriptures Hebrew Bible Project. Adapted from HebrewStrong.xml. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "file": "inputs/bsb_tables.tsv",
+    "url": "https://bereanbible.com/bsb_tables.tsv",
+    "sha256": "aa2a9a0f004d015738cd1839c7c56c3be2549e0d4f4537090c2017268c223c60",
+    "bytes": 85525369,
+    "terms": "Berean Bible, public domain; see https://berean.bible/downloads.htm"
+  },
+  {
+    "file": "inputs/Easton.zip",
+    "url": "https://www.crosswire.org/ftpmirror/pub/sword/packages/rawzip/Easton.zip",
+    "sha256": "f6dd054554764e2e97d5d189a697eb26039054578a9ccf98ce668ab810341c6e",
+    "bytes": 1437674,
+    "terms": "CrossWire 2.0.1; public domain per module configuration."
+  },
+  {
+    "file": "inputs/MHCC.zip",
+    "url": "https://www.crosswire.org/ftpmirror/pub/sword/packages/rawzip/MHCC.zip",
+    "sha256": "c2879c5b9a4eb2d9a932a525d31f8c61ffd72ad63a07c3fb98854b47e41ba024",
+    "bytes": 1773039,
+    "terms": "CrossWire 2.0; public domain per module configuration."
+  },
+  {
+    "file": "inputs/mhcc.txt",
+    "url": "https://ccel.org/ccel/h/henry/mhcc/cache/mhcc.txt",
+    "sha256": "7af7f0feef2a8522263d48825a170125f4c421d14250212d83db6aef6d4f5269",
+    "bytes": 5661067,
+    "terms": "CCEL text, public domain per header."
+  },
+  {
+    "file": "editions/asv.json",
+    "url": "https://bible.helloao.org/api/eng_asv/complete.simple.json",
+    "sha256": "0bab509965a794ad3b923f077ddcb7ae60c2f61a19e2c3adb72ec280ab901f27",
+    "bytes": 6646414,
+    "terms": "American Standard Version (1901): https://ebible.org/Scriptures/details.php?id=eng-asv"
+  },
+  {
+    "file": "editions/dby.json",
+    "url": "https://bible.helloao.org/api/eng_dby/complete.simple.json",
+    "sha256": "c70d8c502f09b9f36dfa26a2139f0a61da5d9ee498c9a81e9afa2507a229d6d6",
+    "bytes": 6448032,
+    "terms": "Darby Translation: https://ebible.org/Scriptures/details.php?id=engDBY"
+  },
+  {
+    "file": "editions/gnv.json",
+    "url": "https://bible.helloao.org/api/eng_gnv/complete.simple.json",
+    "sha256": "df13e9c7c2566fad609c71683850024303d465478333ec899fd3fbd021ccbc31",
+    "bytes": 6033980,
+    "terms": "Geneva Bible 1599: https://ebible.org/Scriptures/details.php?id=enggnv"
+  },
+  {
+    "file": "editions/msb.json",
+    "url": "https://bible.helloao.org/api/eng_msb/complete.simple.json",
+    "sha256": "8884facaa1c7dd21414c6ad41c085eb415e368f9cb18f3b25269890dd88a50bd",
+    "bytes": 6951090,
+    "terms": "Majority Standard Bible: https://ebible.org/Scriptures/details.php?id=engmsb"
+  },
+  {
+    "file": "editions/wbs.json",
+    "url": "https://bible.helloao.org/api/eng_wbs/complete.simple.json",
+    "sha256": "d81aa04f301c550de34f14de2ac3177c03c05bc746f06cf86383d7b709e4fa36",
+    "bytes": 5963865,
+    "terms": "Noah Webster Bible: https://ebible.org/Scriptures/details.php?id=engwebster"
+  },
+  {
+    "file": "inputs/StrongsGreek.zip",
+    "url": "https://www.crosswire.org/ftpmirror/pub/sword/packages/rawzip/StrongsGreek.zip",
+    "sha256": "38f7d29db912d7c6a416cf19bfdefd9bdb9882193634229210a0d10b5cccc434",
+    "bytes": 561494,
+    "terms": "James Strong, 1890; CrossWire StrongsGreek 2.0. Public domain per embedded configuration. Pronunciation and headword only."
+  },
+  {
+    "file": "editions/ylt.json",
+    "url": "https://bible.helloao.org/api/eng_ylt/complete.simple.json",
+    "sha256": "14a68b616335075a1287294a76b898fe9b6021fd9eeec1b3c1931500c67410b1",
+    "bytes": 6023265,
+    "terms": "Young's Literal Translation: https://ebible.org/Scriptures/details.php?id=engylt"
+  },
+  {
+    "file": "geo/ne_10m_land.geojson",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_land.geojson",
+    "sha256": "1ac90796408bc6ad6911d69448485d3c4dbf2190370080368a09976e1c9f7416",
+    "bytes": 10157965,
+    "terms": "Natural Earth public domain; clipped and simplified for offline study."
+  },
+  {
+    "file": "geo/ne_10m_lakes.geojson",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_lakes.geojson",
+    "sha256": "2d036f53dedec578001c5c30c2959ee7d4eebc1306900fa4367c49929ec8f2d9",
+    "bytes": 5043554,
+    "terms": "Natural Earth public domain; clipped and simplified for offline study."
+  },
+  {
+    "file": "geo/ne_10m_rivers_lake_centerlines.geojson",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_rivers_lake_centerlines.geojson",
+    "sha256": "bb854a900ecbd3b408df46d5e16e3e0f974ba55993f9d8b5c26e855273c0905a",
+    "bytes": 7307743,
+    "terms": "Natural Earth public domain; clipped and simplified for offline study."
+  }
+]

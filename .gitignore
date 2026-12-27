@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ruff_cache/
+measure.prof
+/private-source/
+/data/*_vpl.txt
+/data/*_vpl.zip
+/packaging/src/
+/packaging/pkg/
+/packaging/*.tar.xz
+/packaging/*.pkg.tar.*

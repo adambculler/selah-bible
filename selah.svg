@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="night" cx="50%" cy="60%" r="70%">
+      <stop stop-color="#402e56"/><stop offset="1" stop-color="#0a1024"/>
+    </radialGradient>
+  </defs>
+  <rect x="3" y="3" width="122" height="122" rx="27" fill="url(#night)" stroke="#647298" stroke-width="2"/>
+  <g fill="none" stroke-linecap="round" stroke-width="4.5">
+    <path d="M14 69a50 50 0 0 1 100 0" stroke="#ff887f"/>
+    <path d="M20 69a44 44 0 0 1 88 0" stroke="#ffad69"/>
+    <path d="M26 69a38 38 0 0 1 76 0" stroke="#ffdc7d"/>
+    <path d="M32 69a32 32 0 0 1 64 0" stroke="#81dfae"/>
+    <path d="M38 69a26 26 0 0 1 52 0" stroke="#69dcea"/>
+    <path d="M44 69a20 20 0 0 1 40 0" stroke="#839dfd"/>
+    <path d="M50 69a14 14 0 0 1 28 0" stroke="#ca9afe"/>
+    <path d="M64 63v21M57 70h14M17 97q26 0 47 13 21-13 47-13" stroke="#fff1ce"/>
+  </g>
+  <path fill="#fff1ce" d="M17 77q23-1 44 13v12Q40 90 17 90zm94 0q-23-1-44 13v12q21-12 44-12zM24 13l2 7 7 2-7 2-2 7-2-7-7-2 7-2zm78 1 1.5 5 5 1.5-5 1.5-1.5 5-1.5-5-5-1.5 5-1.5z"/>
+</svg>

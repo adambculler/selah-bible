@@ -1,0 +1,26 @@
+pkgname=selah-bible
+pkgver=1.0
+pkgrel=3
+pkgdesc='Offline GTK 4 Bible reader with ten translations, atlas and study tools'
+arch=('any')
+url='https://github.com/adambculler/selah-bible'
+license=('MIT' 'CC-BY-4.0' 'LicenseRef-Selah-Resources')
+depends=('python' 'python-gobject' 'gtk4' 'libadwaita' 'python-cairo' 'sqlite' 'noto-fonts')
+makedepends=('desktop-file-utils')
+source=("$pkgname-$pkgver.tar.xz::$url/releases/download/v$pkgver/full.tar.xz")
+sha256sums=('52a7eecd124de89524f9ea63d1c7999122934b770bef0e878f78105e632666d6')
+
+package() {
+    cd "$srcdir/selah"
+    local app="$pkgdir/usr/lib/$pkgname"
+    install -dm755 "$app"/{data,studies,packs} "$pkgdir/usr/bin"
+    install -m644 *.py *.md *.json LICENSE selah.svg org.selah.Reader.desktop "$app/"
+    install -m644 data/{art,scripture,layout,speech}.db "$app/data/"
+    install -m644 studies/{study,words,reference}.db studies/{atlas,geography,greek-pron}.json "$app/studies/"
+    install -m644 packs/{ASV,DBY,MSB,WBS,GNV,YLT}.db "$app/packs/"
+    install -m755 selah "$app/selah"
+    ln -s "/usr/lib/$pkgname/selah" "$pkgdir/usr/bin/$pkgname"
+    desktop-file-install --dir="$pkgdir/usr/share/applications" --set-key=Exec --set-value="$pkgname" --set-name='Selah Bible' org.selah.Reader.desktop
+    install -Dm644 selah.svg "$pkgdir/usr/share/icons/hicolor/scalable/apps/org.selah.Reader.svg"
+    install -Dm644 -t "$pkgdir/usr/share/licenses/$pkgname" LICENSE RESOURCES.md
+}
